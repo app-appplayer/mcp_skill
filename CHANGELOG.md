@@ -1,3 +1,12 @@
+## [0.3.1] - 2026-12-02
+
+### Fixed
+- `DefaultBundleValidator` awaits the validation it delegates to inside its `try`, so a validation error is reported by the validator instead of escaping it.
+
+### Changed
+- `mcp_bundle` floor raised to `^0.4.14`.
+- README links to samples, lessons and the magazine.
+
 ## [0.3.0] - 2026-10-30 - Branch, loop and output steps, one conversion from bundle skills, tool errors fail the step
 
 ### Breaking

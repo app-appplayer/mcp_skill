@@ -149,7 +149,7 @@ class DefaultBundleValidator extends BundleValidator {
     // Parse and validate
     try {
       final bundle = SkillBundle.fromJson(json);
-      return validate(bundle);
+      return await validate(bundle);
     } catch (e) {
       return BundleValidationResult.invalid([
         BundleValidationError(
